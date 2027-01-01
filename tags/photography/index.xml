@@ -7,14 +7,16 @@
  &lt;meta itemprop="url" content="https://www.themaingate.net" />
  &lt;/span>
  
- &lt;meta itemprop="caption" content="The road ahead, or behind? (view from the Mt Koya pilgrimage trail)" />
+ &lt;meta itemprop="caption" content="The road ahead, or behind? (viewpoint along the Mt. Koya pilgrimage trail, 町石道展望台)" />
  
+ 
+ &lt;meta itemprop="name" content="View of a road bridge in a foggy forest, backlit by sun" />
  
  
  &lt;meta itemprop="width" content="2000" />
  
  
- &lt;meta itemprop="height" content="1334" />
+ &lt;meta itemprop="height" content="1340" />
  
  &lt;span itemscope itemprop="thumbnail" itemtype="https://schema.org/ImageObject">
  &lt;meta itemprop="url" content="/wp-content/uploads/2026/2026-11-18_2V9A6264-500px-resize.jpeg" />
@@ -23,23 +25,23 @@
  &lt;meta itemprop="genre" content="Travel Photography" />
  
  
- &lt;meta itemprop="keywords" content="undefined" />
+ &lt;meta itemprop="keywords" content="mt koya, koyasan, bridge, road, forest, japan" />
  
  
  &lt;span itemprop="contentLocation" itemscope itemtype="http://schema.org/Place">
- &lt;meta itemprop="address" content="undefined, undefined, undefined">
+ &lt;meta itemprop="address" content="Koyasan, Japan">
  
  &lt;span itemprop="geo" itemscope itemtype="http://schema.org/GeoCoordinates">
- &lt;meta itemprop="latitude" content="undefined" />
- &lt;meta itemprop="longitude" content="undefined" />
+ &lt;meta itemprop="latitude" content="34.2909532" />
+ &lt;meta itemprop="longitude" content="135.543641" />
  
  &lt;meta itemprop="elevation" content="undefined" />
  
  &lt;/span>
- &lt;meta itemprop="latitude" content="undefined">
+ &lt;meta itemprop="latitude" content="34.2909532">
  
  
- &lt;meta itemprop="longitude" content="undefined">
+ &lt;meta itemprop="longitude" content="135.543641">
  
  &lt;/span>
  
@@ -53,11 +55,11 @@
  &lt;source type="image/jpeg" media="(max-width: 1000px)" srcset="https://www.davidbcalhoun.com/wp-content/uploads/2026/2026-11-18_2V9A6264-1000px-resize.jpeg" />
  &lt;source type="image/jpeg" media="(min-width: 1001px)" srcset="https://www.davidbcalhoun.com/wp-content/uploads/2026/2026-11-18_2V9A6264-2000px-resize.jpeg" />
 
- &lt;img data-foo="2" itemprop="url" src="https://www.davidbcalhoun.com/wp-content/uploads/2026/2026-11-18_2V9A6264-2000px-resize.jpeg" loading="lazy" alt="" width="2000" height="1334" style="aspect-ratio: 2000 / 1334;" />
+ &lt;img data-foo="2" itemprop="url" src="https://www.davidbcalhoun.com/wp-content/uploads/2026/2026-11-18_2V9A6264-2000px-resize.jpeg" loading="lazy" alt="View of a road bridge in a foggy forest, backlit by sun" width="2000" height="1340" style="aspect-ratio: 2000 / 1340;" />
  &lt;/picture>
  &lt;/a>
  
- &lt;figcaption>The road ahead, or behind? (view from the Mt Koya pilgrimage trail)&lt;/figcaption>
+ &lt;figcaption>The road ahead, or behind? (viewpoint along the Mt. Koya pilgrimage trail, 町石道展望台)&lt;/figcaption>
  &lt;/figure>
  
 &lt;p>This was an eventful year, basically a sort of gap year. I quit my job at the end of February to finish hiking the southern Appalachian Trail, something I had left unfinished when I hiked the northern half in 2019.&lt;/p></description></item><item><title>My year in photos (2025)</title><link>https://www.davidbcalhoun.com/2025/my-year-in-photos-2025/</link><pubDate>Wed, 31 Dec 2025 00:00:00 +0000</pubDate><guid>https://www.davidbcalhoun.com/2025/my-year-in-photos-2025/</guid><description>&lt;figure itemprop="image" itemscope itemtype="https://schema.org/ImageObject" class="center landscape">
