@@ -40,7 +40,6 @@ So many things in my life were pointing this direction this year, seeing not onl
 I'm happy to say that I waited no longer, and I successfully completed the southern half of the trail, meaning I have now hiked the entire length of the trail!
 
 My hike was a bit nonconventional - most hikers hike it northbound from Georgia to Maine.  Aiming for more solitude and better weather, in 2019 I started a "flip flop" hike that took me northbound starting from the spiritual midpoint of the trail in Harper's Ferry, WV (also the home of the Appalachian Trail Conservancy (ATC), and unexpectedly a place easily accessible by a daily train from Washington, DC).  That took me about 1200 miles all the way to Katahdin, the northern terminus of the trail.  At the time I felt a combination of satisfied, tired, and also a sense that I'd run out of time to beat the cold weather that year, as it was already getting quite cold - it was definitely freezing the morning of the day I summited Katahdin.
-
 So I came off the trail, with plans to complete it... someday.
 
 "Someday" turned out to be this year.  My main goal: finishing that remaining southern half.  And an extra stretch goal was to rehike the northern half if I was feeling up for it.  But with the heat, wildfire smoke from Canada, and satisfaction and eagerness to work on other projects, I was happy to call it quits at Harper's Ferry, WV, where I had a little celebration with nonalcoholic wine with my family at the ATC headquarters.
